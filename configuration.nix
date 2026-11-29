@@ -279,10 +279,7 @@
   };
   programs.gamemode.enable = true;
   programs.gamescope.enable = true;
-  programs.appimage = {
-    enable = true;
-    binfmt = true;
-  };
+  programs.appimage.enable = true;
   programs.proxychains = {
     enable = true;
     proxyDNS = true;
