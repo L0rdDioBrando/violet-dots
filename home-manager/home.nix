@@ -284,9 +284,6 @@
         # Mpv
         "video/*" = [ "mpv.desktop" ];
         "audio/*" = [ "mpv.desktop" ];
-
-        # Neovim
-        "text/*" = [ "neovim.desktop" ];
       };
       associations.added = {
         "image/*" = [ "imv.desktop" ];
