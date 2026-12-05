@@ -138,16 +138,15 @@
         1111
       ];
     }; # Firewall
-    nftables.enable = false;
-    enableIPv6 = true;
+    nftables.enable = true;
+    enableIPv6 = false;
   };
 
   services.zapret-discord-youtube = {
     enable = true;
-    configName = "general(ALT13)";
-    listGeneral = [
-      "rutracker.org"
-    ];
+    configName = "general (ALT11)";
+    youtubeWs = "ws-fake";
+    ipv6 = false;
   };
 
   # NaiveProxy systemd service
