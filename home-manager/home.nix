@@ -44,6 +44,7 @@
     xwayland-satellite
     ipset
     trash-cli
+    android-tools
     (callPackage ./custom-pkgs/naiveproxy.nix { })
     (callPackage ./custom-pkgs/sing-box.nix { })
     # Apps
@@ -73,6 +74,8 @@
     # Languages
     python3
     basedpyright
+    ruff
+    uv
     nodejs
     pnpm
     go
