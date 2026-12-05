@@ -67,7 +67,7 @@ if status is-interactive
     "
     set -gx FZF_CTRL_T_COMMAND $FZF_DEFAULT_COMMAND
     set -gx FZF_CTRL_T_OPTS "--preview-window=hidden"
-    set -gx FZF_ALT_C_COMMAND $FZF_DEFAULT_COMMAND
+    set -gx FZF_ALT_C_COMMAND "fd -t d -d 1"
     set -gx FZF_ALT_C_OPTS "\
         --preview-window=hidden \
         --header='CTRL-E Edit | CTRL-Y Open with yazi | CTRL-C Copy | CTRL-/ Preview | CTRL-Q/ESC Quit' \
