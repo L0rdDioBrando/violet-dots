@@ -20,7 +20,10 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    zapret-discord-youtube.url = "github:kartavkun/zapret-discord-youtube";
+    zapret-discord-youtube = {
+      url = "github:kartavkun/zapret-discord-youtube";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
   };
 
@@ -42,10 +45,10 @@
             nixpkgs.overlays = [
               (final: prev: {
                 limine = prev.limine.overrideAttrs {
-                  version = "12.11.1";
+                  version = "12.11.3";
                   src = final.fetchurl {
-                    url = "https://github.com/Limine-Bootloader/Limine/releases/download/v12.11.1/limine-12.11.1.tar.gz";
-                    hash = "sha256:95b4b52fbafeebad14d5faf9e73bf974da58f68d41d1713bcc452712baddebbd";
+                    url = "https://github.com/Limine-Bootloader/Limine/releases/download/v12.11.3/limine-12.11.3.tar.gz";
+                    hash = "sha256:cd64a0987cb6ee91a9f66bc0d3ebd207d08e53e5cf1c6bf9e72bcfbb0033ab97";
                   };
                 };
               })
