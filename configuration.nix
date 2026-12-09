@@ -142,11 +142,29 @@
     enableIPv6 = false;
   };
 
-  services.zapret-discord-youtube = {
+  services.zapret2 = {
     enable = true;
-    configName = "general (ALT11)";
-    youtubeWs = "ws-fake";
-    ipv6 = false;
+    extraOptions = [
+      "--debug"
+      "--hostlist=/etc/nixos/home-manager/configs/hostlists/ipset-all.txt"
+      "--hostlist=/etc/nixos/home-manager/configs/hostlists/ipset-exclude.txt"
+      "--hostlist=/etc/nixos/home-manager/configs/hostlists/list-exclude.txt"
+      "--hostlist=/etc/nixos/home-manager/configs/hostlists/list-general.txt"
+      "--hostlist=/etc/nixos/home-manager/configs/hostlists/list-google.txt"
+
+      "--new"
+      ''--name="Quic"''
+      "--filter-udp=443"
+      "--payload=quic_initial"
+      "--lua-desync=fake:blob=quic_google:repeats=6"
+
+      "--new"
+      ''--name="TLS"''
+      "--filter-tcp=80,443"
+      "--payload=tls_client_hello,http_req"
+      "--out-range=-d8"
+      "--lua-desync=multidisorder:pos=1,host+2,sld+2,sld+5,sniext+1,sniext+2,endhost-2:seqovl=1"
+    ];
   };
 
   # NaiveProxy systemd service
