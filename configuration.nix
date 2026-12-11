@@ -1,4 +1,7 @@
 { pkgs, inputs, ... }:
+let
+  lists_dir = "/etc/nixos/home-manager/configs/hostlists";
+in
 {
   # Imports
   imports = [
@@ -130,7 +133,7 @@
       "1.0.0.1"
     ]; # DNS servers
     firewall = {
-      enable = false;
+      enable = true;
       allowedTCPPorts = [
         1111
       ];
@@ -146,24 +149,12 @@
     enable = true;
     extraOptions = [
       "--debug"
-      "--hostlist=/etc/nixos/home-manager/configs/hostlists/ipset-all.txt"
-      "--hostlist=/etc/nixos/home-manager/configs/hostlists/ipset-exclude.txt"
-      "--hostlist=/etc/nixos/home-manager/configs/hostlists/list-exclude.txt"
-      "--hostlist=/etc/nixos/home-manager/configs/hostlists/list-general.txt"
-      "--hostlist=/etc/nixos/home-manager/configs/hostlists/list-google.txt"
-
-      "--new"
-      ''--name="Quic"''
-      "--filter-udp=443"
-      "--payload=quic_initial"
-      "--lua-desync=fake:blob=quic_google:repeats=6"
-
-      "--new"
-      ''--name="TLS"''
+      "--hostlist=${lists_dir}/list-general.txt"
+      "--hostlist=${lists_dir}/list-google.txt"
       "--filter-tcp=80,443"
-      "--payload=tls_client_hello,http_req"
       "--out-range=-d8"
-      "--lua-desync=multidisorder:pos=1,host+2,sld+2,sld+5,sniext+1,sniext+2,endhost-2:seqovl=1"
+      "--payload=tls_client_hello,http_req"
+      "--lua-desync=fakeddisorder:pos=midsld:badsum"
     ];
   };
 
@@ -272,6 +263,7 @@
   environment.systemPackages = with pkgs; [
     limine-full
     cacert
+    zapret2
   ];
 
   # Enable flatpak packages
