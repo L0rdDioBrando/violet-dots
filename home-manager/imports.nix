@@ -1,14 +1,6 @@
 { ... }:
 
 {
-  # Configs ~/
-  home.file = {
-    # Zsh
-    ".zshrc".source = ./configs/zsh/zshrc;
-    ".theme.zsh-theme".source = ./configs/zsh/theme.zsh-theme;
-    ".config/fsh/catppuccin-macchiato.ini".source = ./configs/zsh/catppuccin-macchiato-fsh.ini;
-  };
-
   # Configs ~/.config/
   xdg.configFile = {
     # Fish
@@ -49,9 +41,6 @@
 
     # Zathura
     "zathura/".source = ./configs/zathura;
-
-    # Cava
-    #    "cava/".source = ./configs/cava;
 
     # Fastfetch
     "fastfetch/".source = ./configs/fastfetch;
