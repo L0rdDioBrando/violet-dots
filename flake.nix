@@ -28,7 +28,6 @@
       nixpkgs,
       catppuccin,
       home-manager,
-      zapret-discord-youtube,
       ...
     }@inputs:
     {
@@ -52,7 +51,6 @@
           })
           ./configuration.nix
           { nixpkgs.hostPlatform = "x86_64-linux"; }
-          zapret-discord-youtube.nixosModules.withTestTools
           catppuccin.nixosModules.catppuccin
           home-manager.nixosModules.home-manager
           {
