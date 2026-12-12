@@ -11,3 +11,13 @@ edit = [
 play = [
 	{ run = "mpv %s", orphan = true, for = "unix" },
 ]
+
+[[plugin.prepend_fetchers]]
+url   = "*"
+run   = "git"
+group = "git"
+
+[[plugin.prepend_fetchers]]
+url   = "*/"
+run   = "git"
+group = "git"

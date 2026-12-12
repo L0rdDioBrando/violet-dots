@@ -3,5 +3,15 @@ use = "XYenon/clipboard"
 rev = "4b4b6c5"
 hash = "cdcc9c84c9757d585af78c87b012f38b"
 
+[[plugin.deps]]
+use = "yazi-rs/plugins:git"
+rev = "bebf713"
+hash = "347cc6b190eb0c2fd60513cc7ae37412"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:full-border"
+rev = "bebf713"
+hash = "17ebde15c4349f90aedbc45984b98db2"
+
 [flavor]
 deps = []
