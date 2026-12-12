@@ -5,14 +5,14 @@
   ...
 }:
 let
-  version = "1.15.0-alpha.17";
+  version = "1.15.0-beta.1";
 in
 stdenv.mkDerivation {
   pname = "sing-box";
   version = "${version}";
   src = fetchurl {
     url = "https://github.com/SagerNet/sing-box/releases/download/v${version}/sing-box-${version}-linux-amd64.tar.gz";
-    sha256 = "sha256:dfe082f0966eb185aa96c6a1ad4810a16d58483597c1bc80f181d47a6b019061";
+    sha256 = "sha256:de79d0b54d1e633072b97500d914ee22917cbe5cd328b01a1d2a74dc6cc1d686";
   };
   buildInputs = [ pkgs.stdenv.cc.cc.lib ];
   installPhase = ''
