@@ -129,16 +129,22 @@ in
     networkmanager.enable = true;
     hostName = "nixos";
     nameservers = [
-      "1.1.1.1"
-      "1.0.0.1"
+      "9.9.9.9"
+      "149.112.112.112"
     ]; # DNS servers
     firewall = {
       enable = true;
+      filterForward = true;
       allowedTCPPorts = [
         1111
       ];
       allowedUDPPorts = [
         1111
+        443
+      ];
+      trustedInterfaces = [
+        "enp3s0"
+        "tun0"
       ];
     }; # Firewall
     nftables.enable = true;
