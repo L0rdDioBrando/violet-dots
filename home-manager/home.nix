@@ -31,7 +31,6 @@
     jq
     fastfetch
     ffmpeg-full
-    yt-dlp
     dust
     duf
     bc
@@ -171,6 +170,19 @@
       thumbfast
       mpris
     ];
+  };
+  programs.yt-dlp = {
+    enable = true;
+    extraConfig = ''
+      -x
+      --audio-quality 0
+      --embed-metadata
+      --embed-thumbnail
+      --ppa "ThumbnailsConvertor+ffmpeg_o:-c:v mjpeg -vf crop=\"'min(iw,ih)':'min(iw,ih)'\""
+      -o "%(title)s.%(ext)s"
+      --cookies-from-browser firefox
+      --force-ipv4
+    '';
   };
   programs.obs-studio = {
     enable = true;
