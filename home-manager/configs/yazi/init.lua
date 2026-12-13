@@ -5,6 +5,7 @@ require("git"):setup {
 
 require("full-border"):setup()
 
+-- Show symlink in status bar
 Status:children_add(function(self)
   local h = self._current.hovered
   if h and h.link_to then
@@ -14,6 +15,7 @@ Status:children_add(function(self)
   end
 end, 3300, Status.LEFT)
 
+-- Show user/group of files in status bar
 Status:children_add(function()
   local h = cx.active.current.hovered
   if not h or ya.target_family() ~= "unix" then
@@ -28,6 +30,7 @@ Status:children_add(function()
   }
 end, 500, Status.RIGHT)
 
+-- Show username and hostname in header
 Header:children_add(function()
   if ya.target_family() ~= "unix" then
     return ""
