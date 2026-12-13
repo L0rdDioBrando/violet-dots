@@ -129,8 +129,8 @@ in
     networkmanager.enable = true;
     hostName = "nixos";
     nameservers = [
-      "9.9.9.9"
-      "149.112.112.112"
+      "1.1.1.1"
+      "1.0.0.1"
     ]; # DNS servers
     firewall = {
       enable = true;
