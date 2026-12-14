@@ -189,19 +189,13 @@ in
     useXkbConfig = true;
   };
 
-  # XKB settings
-  services.xserver = {
-    enable = true;
-    xkb = {
-      layout = "us,ru";
-      variant = "";
-      options = "grp:alt_shift_toggle";
-    };
-  };
+  # X server
+  services.xserver.enable = true;
 
   # Session variables
   environment.sessionVariables = {
     NH_OS_FLAKE = "/etc/nixos";
+    NIXOS_OZONE_WL = "1";
   };
 
   # Catppuccin
