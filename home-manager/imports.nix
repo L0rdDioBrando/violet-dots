@@ -24,6 +24,9 @@
     # Zellij
     "zellij/".source = ./configs/zellij;
 
+    # Lazygit
+    "lazygit/".source = ./configs/lazygit;
+
     # Mpv
     "mpv/".source = ./configs/mpv;
 
