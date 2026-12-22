@@ -56,7 +56,6 @@
     bluetui
     (callPackage ./custom-pkgs/osu.nix { })
     lazygit
-    gitui
     nicotine-plus
     imv
     libreoffice
