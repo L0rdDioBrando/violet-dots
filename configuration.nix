@@ -85,6 +85,10 @@ in
     graphics = {
       enable = true;
       enable32Bit = true;
+      extraPackages = with pkgs; [
+        libva
+        libva-utils
+      ];
     };
     amdgpu.initrd.enable = true; # Graphics
     keyboard.qmk = {
