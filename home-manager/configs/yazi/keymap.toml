@@ -30,3 +30,8 @@ desc = "Cd to /etc/nixos/"
 on = [ "g", "v" ]
 run = "cd ~/.config/nvim/"
 desc = "Cd to ~/.config/nvim/"
+
+[[mgr.prepend_keymap]]
+on = [ "g", "v" ]
+run = "cd ~/.config/nvim/"
+desc = "Cd to ~/.config/nvim/"
