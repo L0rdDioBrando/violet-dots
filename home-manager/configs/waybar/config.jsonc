@@ -72,7 +72,6 @@
   "temperature": {
     "interval": 1,
     "thermal-zone": 2,
-    "critical-threshold": 80,
     "format": "{temperatureC}°C "
   },
   "clock": {
