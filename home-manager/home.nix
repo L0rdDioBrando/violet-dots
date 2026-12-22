@@ -19,6 +19,8 @@
     psmisc
     ripgrep
     p7zip
+    zip
+    unzip
     curl
     playerctl
     bat
@@ -59,8 +61,6 @@
     imv
     libreoffice
     telegram-desktop
-    zathura
-    zathuraPkgs.zathura_pdf_mupdf
     pavucontrol
     qbittorrent
     obsidian
@@ -137,6 +137,15 @@
     enable = true;
     package = pkgs.yazi.override {
       _7zz = pkgs._7zz-rar;
+    };
+  };
+  programs.zathura = {
+    enable = true;
+    package = pkgs.zathura.override {
+      plugins = with pkgs.zathuraPkgs; [
+        zathura_pdf_mupdf
+        zathura_cb
+      ];
     };
   };
   programs.zen-browser = {
@@ -292,6 +301,8 @@
         # Zathura
         "application/pdf" = [ "org.pwmt.zathura.desktop" ];
         "application/x-pdf" = [ "org.pwmt.zathura.desktop" ];
+        "application/vnd.comicbook+zip" = [ "org.pwmt.zathura-cb.desktop" ];
+        "application/x-cbz" = [ "org.pwmt.zathura-cb.desktop" ];
 
         # Imv
         "image/*" = [ "imv.desktop" ];
