@@ -87,19 +87,19 @@
     {
       "type": "theme",
       "key": "├─ theme",
-      "format": "{theme1}",
+      "format": "{theme2}",
       "keyColor": "#b7bdf8"
     },
     {
       "type": "icons",
       "key": "├─ icons",
-      "format": "{icons1}",
+      "format": "{icons2}",
       "keyColor": "#b7bdf8"
     },
     {
       "type": "font",
       "key": "├─ font",
-      "format": "{font1}",
+      "format": "{font2}",
       "keyColor": "#b7bdf8"
     },
     {
