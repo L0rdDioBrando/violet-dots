@@ -90,5 +90,5 @@ gui:
       - 
       - 
       - 
-    rate: 360
+    rate: 180
   statusPanelView: allBranchesLog
