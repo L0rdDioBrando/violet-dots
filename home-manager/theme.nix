@@ -30,7 +30,7 @@
   # Qt theme
   qt = {
     enable = true;
-    platformTheme.name = "qt6ct";
+    platformTheme.name = "kde";
     style.name = "kvantum";
     qt6ctSettings = {
       Appearance = {
@@ -198,7 +198,7 @@
         XftHintStyle = "hintslight";
         XftSubPixel = "rgb";
         fixed = "FiraCode Nerd Font Mono,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0";
-        font = "FiraCode Nerd Font Mono,24,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0";
+        font = "FiraCode Nerd Font Mono,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0";
         menuFont = "FiraCode Nerd Font Mono,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0";
         smallestReadableFont = "FiraCode Nerd Font,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0";
         toolBarFont = "FiraCode Nerd Font Mono,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0";
