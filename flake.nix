@@ -43,7 +43,7 @@
                   version = "12.12.0";
                   src = final.fetchurl {
                     url = "https://github.com/Limine-Bootloader/Limine/releases/download/v12.12.0/limine-12.12.0.tar.gz";
-                    hash = "sha256:c79f417dbda8f431c6907f1306da83205fe4200130d7d5011786d290e860ff40";
+                    hash = "sha256-jCMfyN6bfon86boLmHavDQAAuCtBg2YmduTGGJ6mqiM=";
                   };
                 };
               })
