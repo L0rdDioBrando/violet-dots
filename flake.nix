@@ -40,10 +40,10 @@
             nixpkgs.overlays = [
               (final: prev: {
                 limine = prev.limine.overrideAttrs {
-                  version = "12.11.3";
+                  version = "12.12.0";
                   src = final.fetchurl {
-                    url = "https://github.com/Limine-Bootloader/Limine/releases/download/v12.11.3/limine-12.11.3.tar.gz";
-                    hash = "sha256:cd64a0987cb6ee91a9f66bc0d3ebd207d08e53e5cf1c6bf9e72bcfbb0033ab97";
+                    url = "https://github.com/Limine-Bootloader/Limine/releases/download/v12.12.0/limine-12.12.0.tar.gz";
+                    hash = "sha256:c79f417dbda8f431c6907f1306da83205fe4200130d7d5011786d290e860ff40";
                   };
                 };
               })
