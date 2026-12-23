@@ -68,7 +68,6 @@
     rofi
     strawberry
     kdePackages.qtstyleplugin-kvantum
-    kdePackages.qt6ct
     # Languages
     python3
     basedpyright
