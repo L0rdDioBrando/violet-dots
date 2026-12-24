@@ -31,18 +31,6 @@
   qt = {
     enable = true;
     platformTheme.name = "kde";
-    style.name = "kvantum";
-    kvantum = {
-      enable = true;
-      themes = [
-        (pkgs.catppuccin-kvantum.override {
-          accent = "lavender";
-          variant = "macchiato";
-        })
-      ];
-      settings.General = {
-        theme = "catppuccin-macchiato-lavender";
-      };
     style = {
       name = "Darkly";
       package = pkgs.darkly;
@@ -181,7 +169,6 @@
       KDE = {
         contrast = 4;
         frameContrast = 0.2;
-        widgetStyle = "kvantum";
         widgetStyle = "Darkly";
       };
       WM = {
@@ -195,9 +182,4 @@
       };
     };
   };
-
-  # Import custom Kvantum theme
-  #xdg.configFile = {
-  #  "Kvantum/catppuccin-macchiato-lavender/".source = ./configs/kvantum;
-  #};
 }
