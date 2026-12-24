@@ -106,6 +106,8 @@
     frei0r
     ladspaPlugins
     mediainfo
+    # KDE
+    (callPackage ./custom-pkgs/catppuccin-kde.nix { })
   ];
 
   programs.nh.enable = true;
