@@ -67,7 +67,6 @@
     swaynotificationcenter
     rofi
     strawberry
-    kdePackages.qtstyleplugin-kvantum
     # Languages
     python3
     basedpyright

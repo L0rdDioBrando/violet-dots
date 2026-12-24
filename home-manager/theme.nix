@@ -43,6 +43,9 @@
       settings.General = {
         theme = "catppuccin-macchiato-lavender";
       };
+    style = {
+      name = "Darkly";
+      package = pkgs.darkly;
     };
     kde.settings.kdeglobals = {
       "ColorEffects:Disabled" = {
@@ -179,6 +182,7 @@
         contrast = 4;
         frameContrast = 0.2;
         widgetStyle = "kvantum";
+        widgetStyle = "Darkly";
       };
       WM = {
         activeBackground = "36,39,58";
