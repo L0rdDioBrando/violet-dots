@@ -175,6 +175,7 @@
       uosc
       thumbfast
       mpris
+      mpv-playlistmanager
     ];
   };
   programs.yt-dlp = {
