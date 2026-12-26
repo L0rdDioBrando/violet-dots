@@ -46,9 +46,3 @@ button:hover {
   color: @lavender;
   margin-right: 15px;
 }
-
-#cava {
-  color: @lavender;
-  margin-left: 4px;
-  margin-right: 7px;
-}

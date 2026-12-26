@@ -5,8 +5,7 @@
   "margin-left": 4,
   "margin-right": 4,
   "modules-left": [
-    "niri/workspaces",
-    "cava"
+    "niri/workspaces"
   ],
   "modules-center": [
     "custom/music"
@@ -28,29 +27,6 @@
       "active": "",
       "default": ""
     }
-  },
-  "cava": {
-    "framerate": 180,
-    "bars": 18,
-    "autosens": 1,
-    "sensitivity": 2,
-    "format-icons": [
-      " ",
-      "▁",
-      "▂",
-      "▃",
-      "▄",
-      "▅",
-      "▆",
-      "▇",
-      "█"
-    ],
-    "method": "pipewire",
-    "bar_width": 0,
-    "bar_delimiter": 0,
-    "source": "auto",
-    "noise_reduction": 0.77,
-    "input_delay": 2
   },
   "custom/music": {
     "format": "  {}",
