@@ -27,7 +27,6 @@
     git
     imagemagick
     eza
-    sqlite
     file
     fd
     jq
@@ -43,7 +42,6 @@
     steam-run
     vulkan-tools
     xwayland-satellite
-    ipset
     trash-cli
     android-tools
     (callPackage ./custom-pkgs/naiveproxy.nix { })
@@ -56,9 +54,7 @@
     bluetui
     (callPackage ./custom-pkgs/osu.nix { })
     lazygit
-    nicotine-plus
     imv
-    libreoffice
     telegram-desktop
     pavucontrol
     qbittorrent
@@ -255,10 +251,10 @@
     XDG_CURRENT_DESKTOP = "niri";
     NIXOS_OZONE_WL = "1";
     QT_QPA_PLATFORM = "wayland;xcb";
-    XCURSOR_THEME = "catppuccin-macchiato-dark-cursors";
     GTK_USE_PORTAL = "1";
     TERMINAL_FONT = "FiraCode Nerd Font Mono";
     TERMINAL = "kitty";
+    AMD_DEBUG = "notiling";
   };
 
   # Fonts settings
