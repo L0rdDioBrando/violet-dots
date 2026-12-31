@@ -156,7 +156,7 @@ in
   };
 
   services.zapret2 = {
-    enable = true;
+    enable = false;
     extraOptions = [
       "--debug"
       "--hostlist=${lists_dir}/list-general.txt"
