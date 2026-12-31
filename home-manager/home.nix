@@ -221,12 +221,6 @@
         serverAliveInterval = 60;
         AddKeysToAgent = "yes";
       };
-      "fedora" = {
-        hostname = "192.168.3.91";
-        user = "scoleopa";
-        port = 22;
-        identityFile = "~/.ssh/id_ed25519";
-      };
     };
   };
 
