@@ -40,10 +40,19 @@
             nixpkgs.overlays = [
               (final: prev: {
                 limine = prev.limine.overrideAttrs {
-                  version = "12.12.0";
+                  version = "12.13.0";
                   src = final.fetchurl {
-                    url = "https://github.com/Limine-Bootloader/Limine/releases/download/v12.12.0/limine-12.12.0.tar.gz";
-                    hash = "sha256-jCMfyN6bfon86boLmHavDQAAuCtBg2YmduTGGJ6mqiM=";
+                    url = "https://github.com/Limine-Bootloader/Limine/releases/download/v12.13.0/limine-12.13.0.tar.gz";
+                    hash = "sha256-yK5RuHITIvPnmN8AH26fVFE18ibVoo0194Du6Bx72Vo=";
+                  };
+                };
+              })
+              (final: prev: {
+                osu-lazer-bin = prev.osu-lazer-bin.overrideAttrs {
+                  version = "2026.1231.0-lazer";
+                  src = final.fetchurl {
+                    url = "https://github.com/ppy/osu/releases/download/2026.1231.0-lazer/osu.AppImage";
+                    hash = "sha256:101d7fcf15445be403300664c9e5b27d298581ad2f4cd923999445363734e0da";
                   };
                 };
               })

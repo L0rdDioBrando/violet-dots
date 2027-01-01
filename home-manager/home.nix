@@ -52,7 +52,8 @@
     inputs.awww.packages.${pkgs.stdenv.hostPlatform.system}.awww
     gimp
     bluetui
-    (callPackage ./custom-pkgs/osu.nix { })
+    #(callPackage ./custom-pkgs/osu.nix { })
+    osu-lazer-bin
     lazygit
     imv
     telegram-desktop
