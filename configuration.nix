@@ -40,7 +40,7 @@ in
         interface_help_color_bright: b7bdf8
       ";
       style = {
-        wallpapers = [ ./home-manager/configs/niri/wallpapers/wallhaven-45ydw7_1920x1080.png ];
+        wallpapers = [ ./home-manager/configs/niri/wallpapers/Forest.png ];
       };
       maxGenerations = 10;
     };
